@@ -1,5 +1,5 @@
 resource "aws_s3_bucket" "insecure_bucket" {
-  bucket = "insecure-demo-bucket"
+  bucket = "hyde-co-demo-bucket"
 }
 
 resource "aws_s3_bucket_public_access_block" "insecure_bucket" {
